@@ -12,12 +12,6 @@ A practical framework for evaluating and managing third-party risk across the ve
 - **Remediation and monitoring:** assign actions, validate closure evidence, track exceptions, and reassess on schedule or after material changes.
 - **Offboarding:** verify access removal, data return or deletion, subcontractor handling, and closure evidence.
 
-## Optional companion
-
-This README is the primary portfolio page. The optional [completed Word framework](Third-Party_Risk_Framework_Completed_A-E.docx) contains governance, lifecycle, tiering, scoring, approvals, remediation, a fictional case, reusable templates, and references. A separate step-by-step walkthrough is not included in this repository.
-
-Open the `.docx` file in Microsoft Word or a compatible editor. Copy templates A–E from the framework into a working assessment, then adapt the example rules to the organization's own policy and risk appetite. Do not place confidential vendor information in a public repository.
-
 ## Three hypothetical engagements
 
 The updated framework includes a fictional college considering Google Workspace for campus email and files, GameStop consoles for recreation, and H&M clothing for event staff. Each engagement has explicit scope and data/access assumptions, a provisional inherent tier, risk scenarios, public-evidence leads, diligence questions, potential mitigations, and a conditional next step. The companies and the college are not claimed to have had these relationships, and no actual company residual scores or unverified control findings are assigned.
