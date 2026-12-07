@@ -4,8 +4,6 @@
 
 A practical framework for evaluating and managing third-party risk across the vendor lifecycle—from intake and tiering to offboarding. This portfolio edition demonstrates an evidence-led approach to vendor assessments, risk decisions, remediation, and monitoring.
 
-> **Reconstruction disclosure:** The original semester-project files are no longer available. The project description says the framework was aligned with NIST and ISO standards. Francis recalls it as a 2024 final involving three assessments, tentatively Google, GameStop, and H&M; he recalls choosing H&M because he worked there at the time. He also recalls that local businesses, hypothetical vendors, or public companies researched online were possible assignment options. These memories are not recovered project evidence. The original company selections, findings, scoring, sources, exact standards editions, and outcomes remain unverified.
-
 ## What this project covers
 
 - **Intake and inherent tiering:** scope the service, information, access, dependencies, and business impact.
